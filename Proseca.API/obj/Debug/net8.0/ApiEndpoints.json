@@ -1,0 +1,605 @@
+[
+  {
+    "ContainingType": "Proseca.API.Controllers.AccountsController",
+    "Method": "Put",
+    "RelativePath": "api/accounts",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "user",
+        "Type": "Proseca.Shared.Entidades.User",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.AccountsController",
+    "Method": "Get",
+    "RelativePath": "api/accounts",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.AccountsController",
+    "Method": "ChangePasswordAsync",
+    "RelativePath": "api/accounts/changePassword",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Proseca.Shared.DTOs.ChangePasswordDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.AccountsController",
+    "Method": "ConfirmEmailAsync",
+    "RelativePath": "api/accounts/ConfirmEmail",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "token",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.AccountsController",
+    "Method": "CreateUser",
+    "RelativePath": "api/accounts/CreateUser",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Proseca.Shared.DTOs.UserDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.AccountsController",
+    "Method": "Login",
+    "RelativePath": "api/accounts/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Proseca.Shared.DTOs.LoginDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.AccountsController",
+    "Method": "RecoverPassword",
+    "RelativePath": "api/accounts/RecoverPassword",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Proseca.Shared.DTOs.EmailDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.AccountsController",
+    "Method": "ResedToken",
+    "RelativePath": "api/accounts/ResedToken",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Proseca.Shared.DTOs.EmailDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.AccountsController",
+    "Method": "ResetPassword",
+    "RelativePath": "api/accounts/ResetPassword",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Proseca.Shared.DTOs.ResetPasswordDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.AnimalesController",
+    "Method": "Get",
+    "RelativePath": "api/Animales",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.AnimalesController",
+    "Method": "Post",
+    "RelativePath": "api/Animales",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "animal",
+        "Type": "Proseca.Shared.Entidades.Animal",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.AnimalesController",
+    "Method": "Put",
+    "RelativePath": "api/Animales",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "animal",
+        "Type": "Proseca.Shared.Entidades.Animal",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.AnimalesController",
+    "Method": "Get",
+    "RelativePath": "api/Animales/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.AnimalesController",
+    "Method": "Delete",
+    "RelativePath": "api/Animales/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.EventosDeSaludController",
+    "Method": "Get",
+    "RelativePath": "api/EventosDeSalud",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.EventosDeSaludController",
+    "Method": "Post",
+    "RelativePath": "api/EventosDeSalud",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "eventoDeSalud",
+        "Type": "Proseca.Shared.Entidades.EventoDeSalud",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.EventosDeSaludController",
+    "Method": "Put",
+    "RelativePath": "api/EventosDeSalud",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "eventoDeSalud",
+        "Type": "Proseca.Shared.Entidades.EventoDeSalud",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.EventosDeSaludController",
+    "Method": "Get",
+    "RelativePath": "api/EventosDeSalud/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.EventosDeSaludController",
+    "Method": "Delete",
+    "RelativePath": "api/EventosDeSalud/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.FincasController",
+    "Method": "Get",
+    "RelativePath": "api/Fincas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.FincasController",
+    "Method": "Post",
+    "RelativePath": "api/Fincas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "finca",
+        "Type": "Proseca.Shared.Entidades.Finca",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.FincasController",
+    "Method": "Put",
+    "RelativePath": "api/Fincas",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "finca",
+        "Type": "Proseca.Shared.Entidades.Finca",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.FincasController",
+    "Method": "Get",
+    "RelativePath": "api/Fincas/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.FincasController",
+    "Method": "Delete",
+    "RelativePath": "api/Fincas/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.ProduccionesDeLecheController",
+    "Method": "Get",
+    "RelativePath": "api/ProduccionesDeLeche",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.ProduccionesDeLecheController",
+    "Method": "Post",
+    "RelativePath": "api/ProduccionesDeLeche",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pl",
+        "Type": "Proseca.Shared.Entidades.ProduccionLeche",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.ProduccionesDeLecheController",
+    "Method": "Put",
+    "RelativePath": "api/ProduccionesDeLeche",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "produccionesDeLeche",
+        "Type": "Proseca.Shared.Entidades.ProduccionLeche",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.ProduccionesDeLecheController",
+    "Method": "Get",
+    "RelativePath": "api/ProduccionesDeLeche/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.ProduccionesDeLecheController",
+    "Method": "Delete",
+    "RelativePath": "api/ProduccionesDeLeche/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.ReproduccionesController",
+    "Method": "Get",
+    "RelativePath": "api/Reproducciones",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.ReproduccionesController",
+    "Method": "Post",
+    "RelativePath": "api/Reproducciones",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "reproduccion",
+        "Type": "Proseca.Shared.Entidades.Reproduccion",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.ReproduccionesController",
+    "Method": "Put",
+    "RelativePath": "api/Reproducciones",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "reproduccion",
+        "Type": "Proseca.Shared.Entidades.Reproduccion",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.ReproduccionesController",
+    "Method": "Get",
+    "RelativePath": "api/Reproducciones/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.ReproduccionesController",
+    "Method": "Delete",
+    "RelativePath": "api/Reproducciones/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.VacunasController",
+    "Method": "Get",
+    "RelativePath": "api/Vacunas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.VacunasController",
+    "Method": "Post",
+    "RelativePath": "api/Vacunas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "vacuna",
+        "Type": "Proseca.Shared.Entidades.Vacuna",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.VacunasController",
+    "Method": "Put",
+    "RelativePath": "api/Vacunas",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "vacuna",
+        "Type": "Proseca.Shared.Entidades.Vacuna",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.VacunasController",
+    "Method": "Get",
+    "RelativePath": "api/Vacunas/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.VacunasController",
+    "Method": "Delete",
+    "RelativePath": "api/Vacunas/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Proseca.API.Controllers.VacunasController",
+    "Method": "CrearTransaccionVacuna",
+    "RelativePath": "api/Vacunas/TransaccionVacuna",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Proseca.Shared.DTOs.VacunaTransaccionDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

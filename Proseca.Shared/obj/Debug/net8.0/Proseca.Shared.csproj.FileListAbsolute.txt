@@ -1,0 +1,74 @@
+C:\Users\Luis\Downloads\Prosecaa-main\Prosecaa-main\Proseca.Shared\bin\Debug\net8.0\Proseca.Shared.deps.json
+C:\Users\Luis\Downloads\Prosecaa-main\Prosecaa-main\Proseca.Shared\bin\Debug\net8.0\Proseca.Shared.dll
+C:\Users\Luis\Downloads\Prosecaa-main\Prosecaa-main\Proseca.Shared\bin\Debug\net8.0\Proseca.Shared.pdb
+C:\Users\Luis\Downloads\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.csproj.AssemblyReference.cache
+C:\Users\Luis\Downloads\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Luis\Downloads\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.AssemblyInfoInputs.cache
+C:\Users\Luis\Downloads\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.AssemblyInfo.cs
+C:\Users\Luis\Downloads\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Luis\Downloads\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.dll
+C:\Users\Luis\Downloads\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\refint\Proseca.Shared.dll
+C:\Users\Luis\Downloads\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.pdb
+C:\Users\Luis\Downloads\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\ref\Proseca.Shared.dll
+C:\Users\Luis\Downloads\Final\Prosecaa-main\Prosecaa-main\Proseca.Shared\bin\Debug\net8.0\Proseca.Shared.deps.json
+C:\Users\Luis\Downloads\Final\Prosecaa-main\Prosecaa-main\Proseca.Shared\bin\Debug\net8.0\Proseca.Shared.dll
+C:\Users\Luis\Downloads\Final\Prosecaa-main\Prosecaa-main\Proseca.Shared\bin\Debug\net8.0\Proseca.Shared.pdb
+C:\Users\Luis\Downloads\Final\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.csproj.AssemblyReference.cache
+C:\Users\Luis\Downloads\Final\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Luis\Downloads\Final\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.AssemblyInfoInputs.cache
+C:\Users\Luis\Downloads\Final\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.AssemblyInfo.cs
+C:\Users\Luis\Downloads\Final\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Luis\Downloads\Final\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.dll
+C:\Users\Luis\Downloads\Final\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\refint\Proseca.Shared.dll
+C:\Users\Luis\Downloads\Final\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.pdb
+C:\Users\Luis\Downloads\Final\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\ref\Proseca.Shared.dll
+D:\proseca\Nueva carpeta\Prosecaa-main\Prosecaa-main\Proseca.Shared\bin\Debug\net8.0\Proseca.Shared.deps.json
+D:\proseca\Nueva carpeta\Prosecaa-main\Prosecaa-main\Proseca.Shared\bin\Debug\net8.0\Proseca.Shared.dll
+D:\proseca\Nueva carpeta\Prosecaa-main\Prosecaa-main\Proseca.Shared\bin\Debug\net8.0\Proseca.Shared.pdb
+D:\proseca\Nueva carpeta\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.csproj.AssemblyReference.cache
+D:\proseca\Nueva carpeta\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\proseca\Nueva carpeta\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.AssemblyInfoInputs.cache
+D:\proseca\Nueva carpeta\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.AssemblyInfo.cs
+D:\proseca\Nueva carpeta\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.csproj.CoreCompileInputs.cache
+D:\proseca\Nueva carpeta\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.sourcelink.json
+D:\proseca\Nueva carpeta\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.dll
+D:\proseca\Nueva carpeta\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\refint\Proseca.Shared.dll
+D:\proseca\Nueva carpeta\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.pdb
+D:\proseca\Nueva carpeta\Prosecaa-main\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\ref\Proseca.Shared.dll
+C:\Users\Luis\Downloads\Web_Final\Prosecaa-main\Proseca.Shared\bin\Debug\net8.0\Proseca.Shared.deps.json
+C:\Users\Luis\Downloads\Web_Final\Prosecaa-main\Proseca.Shared\bin\Debug\net8.0\Proseca.Shared.dll
+C:\Users\Luis\Downloads\Web_Final\Prosecaa-main\Proseca.Shared\bin\Debug\net8.0\Proseca.Shared.pdb
+C:\Users\Luis\Downloads\Web_Final\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.csproj.AssemblyReference.cache
+C:\Users\Luis\Downloads\Web_Final\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Luis\Downloads\Web_Final\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.AssemblyInfoInputs.cache
+C:\Users\Luis\Downloads\Web_Final\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.AssemblyInfo.cs
+C:\Users\Luis\Downloads\Web_Final\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Luis\Downloads\Web_Final\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.sourcelink.json
+C:\Users\Luis\Downloads\Web_Final\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.dll
+C:\Users\Luis\Downloads\Web_Final\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\refint\Proseca.Shared.dll
+C:\Users\Luis\Downloads\Web_Final\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.pdb
+C:\Users\Luis\Downloads\Web_Final\Prosecaa-main\Proseca.Shared\obj\Debug\net8.0\ref\Proseca.Shared.dll
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca-Backend\Proseca.Shared\bin\Debug\net8.0\Proseca.Shared.deps.json
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca-Backend\Proseca.Shared\bin\Debug\net8.0\Proseca.Shared.dll
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca-Backend\Proseca.Shared\bin\Debug\net8.0\Proseca.Shared.pdb
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca-Backend\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.csproj.AssemblyReference.cache
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca-Backend\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca-Backend\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.AssemblyInfoInputs.cache
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca-Backend\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.AssemblyInfo.cs
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca-Backend\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca-Backend\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.dll
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca-Backend\Proseca.Shared\obj\Debug\net8.0\refint\Proseca.Shared.dll
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca-Backend\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.pdb
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca-Backend\Proseca.Shared\obj\Debug\net8.0\ref\Proseca.Shared.dll
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca.Shared\bin\Debug\net8.0\Proseca.Shared.deps.json
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca.Shared\bin\Debug\net8.0\Proseca.Shared.dll
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca.Shared\bin\Debug\net8.0\Proseca.Shared.pdb
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.csproj.AssemblyReference.cache
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.AssemblyInfoInputs.cache
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.AssemblyInfo.cs
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.dll
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca.Shared\obj\Debug\net8.0\refint\Proseca.Shared.dll
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca.Shared\obj\Debug\net8.0\Proseca.Shared.pdb
+C:\Users\Luis\Downloads\Web_final5\Proseca-Backend\Proseca.Shared\obj\Debug\net8.0\ref\Proseca.Shared.dll
